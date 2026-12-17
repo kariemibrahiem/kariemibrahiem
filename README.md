@@ -14,7 +14,8 @@
 - 🏢 Currently at **Qeema Tech** (Backend Developer) and contracting with **Owl Media Group**
 - 🔥 REST APIs, secure auth (JWT, RBAC), Livewire dashboards, Elasticsearch, HMVC, database performance
 - 🔌 Integrations: **Odoo JSON-RPC**, payment gateways, Flutter apps, Firebase, **Claude AI** / AI-agent workflows
-- 🌍 Based in Menofia, Egypt, willing to relocate to **Cairo**
+- 🌍 Based in **Cairo, Egypt**
+- 🌐 Portfolio: [kariem.matrex.tech](https://kariem.matrex.tech)
 - 📫 **kariemibrahiem110@gmail.com**
 
 ---
@@ -63,16 +64,17 @@ HubSpareParts HMVC ERP & eCommerce: inventory, orders, payments, multi-vendor, S
 
 ## 🚀 Selected Projects
 
-| Project | What I built |
-|---|---|
-| **Cluster / Cluster Care** | Backend, Livewire dashboards, Elasticsearch, Claude AI (iOS & Android apps) |
-| **Travel Management System** | Multi-vendor travel platform: vendors, reservations, commissions, RBAC |
-| **[HubSpareParts](https://hubspareparts.com)** | HMVC Laravel ERP & eCommerce for auto spare parts |
-| **Edrat365** | Real estate management: compounds, ownership, parking, utility meters |
-| **El-Maazon LMS** | LMS backend: courses, students, assistants, payments, permissions |
-| **Clinizone** | Medical lead management, Laravel ↔ Odoo via JSON-RPC |
-| **Mawhebtak** | Short-video talent discovery: media, moderation, messaging |
-| **At3aby** | Legal services: case submission, assignment, documents, follow-up |
+| Project | What I built | Links |
+|---|---|---|
+| **Cluster** | Backend, Livewire dashboards, Elasticsearch, Claude AI | [Google Play](https://play.google.com/store/apps/details?id=net.designfy.cluster) · [App Store](https://apps.apple.com/eg/app/id6443855688) |
+| **Cluster Care** | Backend and admin dashboards for the mobile app | [Google Play](https://play.google.com/store/apps/details?id=net.designfy.cluster.consumer) · [App Store](https://apps.apple.com/eg/app/id6759227948) |
+| **Travel Management System** | Multi-vendor travel platform: vendors, reservations, commissions, RBAC | [Google Play](https://play.google.com/store/apps/details?id=com.topbusiness.travelclub) · [App Store](https://apps.apple.com/eg/app/travel-club/id6744456400) |
+| **HubSpareParts** | HMVC Laravel ERP & eCommerce for auto spare parts | [Live website](https://hubspareparts.com) |
+| **Edrat365** | Real estate management: compounds, ownership, parking, utility meters | Saudi Arabia |
+| **El-Maazon LMS** | LMS backend: courses, students, assistants, payments, permissions | [Google Play](https://play.google.com/store/apps/details?id=com.topbusiness.new_mazoon) |
+| **Clinizone** | Medical lead management, Laravel ↔ Odoo via JSON-RPC | [Live system](https://crm.clinizone.net/dashboard/login) |
+| **Mawhebtak** | Short-video talent discovery: media, moderation, messaging | [Google Play](https://play.google.com/store/apps/details?id=com.topbusiness.mawhebtak) · [App Store](https://apps.apple.com/eg/app/mawhebtac/id6748575013) |
+| **At3aby** | Legal services: case submission, assignment, documents, follow-up | [Google Play](https://play.google.com/store/apps/details?id=com.topbusiness.ataaby) · [App Store](https://apps.apple.com/eg/app/ataaby/id6744648039) |
 
 <sub>Also: KTech, Zakat Platform, Emtithal, Mostasharak, Salonatna, Efada Center, El-Bahgy / El-Dagiwy / Hefny LMS, ESOI Egypt, Well7, Saudi Doors, Brainixa and more.</sub>
 
