@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Kariem Ibrahiem</h1>
 
-<h3 align="center">Laravel Backend Engineer | REST APIs | ERP & Multi-Vendor Platforms</h3>
+<h3 align="center">Full-Stack Laravel Developer | REST APIs | ERP & Multi-Vendor Platforms</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kariemibrahiem&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Laravel Backend Engineer with **2+ years** of experience, **20+ production applications** (web, mobile, ERP, multi-vendor)
+- 🚀 Full-Stack Laravel Developer with **2+ years** of experience, **20+ production applications** (web, mobile, ERP, multi-vendor)
 - 🏢 Currently at **Qeema Tech** (Backend Developer) and contracting with **Owl Media Group**
 - 🔥 REST APIs, secure auth (JWT, RBAC), Livewire dashboards, Elasticsearch, HMVC, database performance
 - 🔌 Integrations: **Odoo JSON-RPC**, payment gateways, Flutter apps, Firebase, **Claude AI** / AI-agent workflows
